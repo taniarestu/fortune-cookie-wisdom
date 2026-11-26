@@ -1,0 +1,1 @@
+Every legacy system was once a Friday deploy that worked.
